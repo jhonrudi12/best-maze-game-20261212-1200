@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lanternfall — The Sunken Labyrinth</title>
+<style>
+  html,body{margin:0;padding:0;background:#070a12;height:100%;overflow:hidden}
+  body{display:flex;align-items:center;justify-content:center;font-family:Georgia,'Times New Roman',serif}
+  #wrap{position:relative;line-height:0}
+  canvas{width:min(100vw,177.78vh);height:auto;display:block;background:#0b0f1a;box-shadow:0 0 60px #000;cursor:crosshair}
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="720" aria-label="Lanternfall maze game"></canvas></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
